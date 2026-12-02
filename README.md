@@ -1,9 +1,9 @@
 # David AI
 
-[![tests](https://github.com/abbassalame-debug/david-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/abbassalame-debug/david-ai/actions/workflows/tests.yml)
-[![frontend](https://github.com/abbassalame-debug/david-ai/actions/workflows/frontend.yml/badge.svg)](https://github.com/abbassalame-debug/david-ai/actions/workflows/frontend.yml)
-[![secrets](https://github.com/abbassalame-debug/david-ai/actions/workflows/secrets.yml/badge.svg)](https://github.com/abbassalame-debug/david-ai/actions/workflows/secrets.yml)
-[![clean install](https://github.com/abbassalame-debug/david-ai/actions/workflows/clean-install.yml/badge.svg)](https://github.com/abbassalame-debug/david-ai/actions/workflows/clean-install.yml)
+[![tests](https://github.com/CarraraAI/david-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/tests.yml)
+[![frontend](https://github.com/CarraraAI/david-ai/actions/workflows/frontend.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/frontend.yml)
+[![secrets](https://github.com/CarraraAI/david-ai/actions/workflows/secrets.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/secrets.yml)
+[![clean install](https://github.com/CarraraAI/david-ai/actions/workflows/clean-install.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/clean-install.yml)
 
 **A local-first multi-agent orchestration, retrieval (RAG) and cross-application automation framework.**
 Apache-2.0 · Python 3.11 · Ollama · LanceDB · FastAPI · React
@@ -38,7 +38,7 @@ approval gates, run-on-copy with undo); and retrieval that returns noise (an emb
 ## Quickstart (no GPU, no cloud)
 
 ```bash
-git clone https://github.com/abbassalame-debug/david-ai
+git clone https://github.com/CarraraAI/david-ai
 cd david-ai
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -66,7 +66,7 @@ fresh Ubuntu and Windows runner.
 Then open `http://127.0.0.1:8000/login`. Without a password and without `DAVID_AUTH=off` the server refuses to start rather than run
 unprotected. Programs that call the HUD (scripts, scheduled jobs) use scoped bearer tokens: `python scripts/hud_tokens.py create <name> "GET /api/..."`.
 
-Configuration is environment variables (see `.env.example`) and one TOML file for the data-boundary policy (`config/vaults.example.toml`: the vault list, which
+Configuration is environment variables (see `.env.example`) and one TOML file for the data-boundary policy (copy `config/vaults.example.toml` to `config/vaults.toml` to change it; the example is used when no copy exists: the vault list, which
 agent may read which vault, the DLP patterns, the knowledge-privacy markers). `david_config.py` is the only module that knows where things live; no other file
 hard-codes a drive letter or a user name.
 
