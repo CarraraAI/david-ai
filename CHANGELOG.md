@@ -61,6 +61,6 @@ All notable changes to this project are listed here. Versions follow [Semantic V
 First public release (untagged): the core engine, the deterministic creative-app bridge, the restaurant-operations example vertical,
 the offline test suite and the documentation.
 
-[1.1.1]: https://github.com/abbassalame-debug/david-ai/releases/tag/v1.1.1
-[1.1.0]: https://github.com/abbassalame-debug/david-ai/releases/tag/v1.1.0
-[1.0.0]: https://github.com/abbassalame-debug/david-ai/commit/09f8866
+[1.1.1]: https://github.com/CarraraAI/david-ai/releases/tag/v1.1.1
+[1.1.0]: https://github.com/CarraraAI/david-ai/releases/tag/v1.1.0
+[1.0.0]: https://github.com/CarraraAI/david-ai/commit/09f8866
