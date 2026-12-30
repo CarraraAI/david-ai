@@ -1,9 +1,57 @@
 # David AI
 
+[![David 2.0, coming in early 2027](docs/images/david-2-banner.webp)](https://carraraai.com/david-2)
+
+**David is an AI program for business that runs on your own computer, in Arabic and English.** It plans, prepares and tracks the work, and nothing runs until you
+approve the exact plan. David is built by [Carrara AI](https://carraraai.com).
+
 [![tests](https://github.com/CarraraAI/david-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/tests.yml)
 [![frontend](https://github.com/CarraraAI/david-ai/actions/workflows/frontend.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/frontend.yml)
 [![secrets](https://github.com/CarraraAI/david-ai/actions/workflows/secrets.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/secrets.yml)
 [![clean install](https://github.com/CarraraAI/david-ai/actions/workflows/clean-install.yml/badge.svg)](https://github.com/CarraraAI/david-ai/actions/workflows/clean-install.yml)
+
+| Version | Status | Who it is for |
+|---|---|---|
+| **1.1.1** | [Public today](https://github.com/CarraraAI/david-ai/releases/tag/v1.1.1), in this repository | Developers, who install it from the command line ([Quickstart](#quickstart-no-gpu-no-cloud)) |
+| **2.0** | In development, planned for early 2027 | Anyone. One free program to install on Windows, with an open-source core |
+
+## David 2.0, coming in early 2027
+
+[![The quote form in David 2.0, with the finished paper beside it](docs/images/david-2-quote-en.webp)](https://carraraai.com/david-2)
+
+**Built and being tested**
+
+- **A chat of its own.** Past conversations are kept, searchable and ready to continue.
+- **Reads photos and scans.** Drop in a picture of a page and ask about it.
+- **Checked figures.** Code does the arithmetic and tests it before you see the answer.
+- **Word and PDF files** that carry your company name and logo.
+- **The start of the day** on one page: mail, calendar, weather, exchange rates and a short brief.
+- **Your news**, from the outlets and subjects you choose.
+
+**Being built now**
+
+- **Quotes and invoices** with your prices and terms, and six ready looks for the paper.
+- **My sources.** Add a book or a law, and David answers with the article or page it used.
+- **Describe your project** in one line, and David suggests the name, client and first tasks.
+- **Voice**, updates without reinstalling, and a System page in plain words.
+
+Release 2.0 uses no cloud AI model. It needs Windows and a graphics card with 16 GB of memory. The latest full test run of the version in development, on
+30 December 2026, passed 13,789 checks in 303 suites. The code of 2.0 is not in this repository yet.
+
+<details>
+<summary>More pictures of 2.0</summary>
+
+![David 2.0 chat comparing two print offers with VAT worked out](docs/images/david-2-chat-en.webp)
+
+![Six ready looks for quotes and invoices](docs/images/david-2-looks.webp)
+
+</details>
+
+**Want to test it?** [Become a tester](https://carraraai.com/contact), or choose **Watch, Custom, Releases** at the top of this page to hear about the release.
+
+---
+
+## David 1.1.1, the version in this repository
 
 **A local-first multi-agent orchestration, retrieval (RAG) and cross-application automation framework.**
 [v1.1.1](https://github.com/CarraraAI/david-ai/releases/tag/v1.1.1) · Apache-2.0 · Python 3.11 · Ollama · LanceDB · FastAPI · React
@@ -102,6 +150,11 @@ a local run on another platform or without the extras has not been tried. In CI 
   `config/vaults.toml`); re-measure them for yours. BM25 scores grow with the corpus, so a large corpus needs a higher floor.
 - **Personas are examples.** The role files are generic; the quality of the agents depends on how well you describe your own work in them.
 - **Video and music generation are experimental** and use the whole GPU while they run.
+
+## Who builds David
+
+David is designed and built by **Abbas Salemeh**, founder of Carrara AI: [carraraai.com](https://carraraai.com) · [LinkedIn](https://www.linkedin.com/in/abbas-salemeh) ·
+info@carraraai.com. Please report security problems as `SECURITY.md` describes, not by email.
 
 ## Licensing
 
